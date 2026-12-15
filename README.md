@@ -35,8 +35,8 @@ generated SDL is valid GraphQL that downstream tooling (e.g.
 
 > Older versions of this library recommended setting
 > `@prototype_schema AbsintheConstraints.Directive` directly. That still
-> works at runtime but omits the directive declaration from SDL output,
-> producing invalid GraphQL. Prefer `use AbsintheConstraints`.
+> works, and Absinthe 1.14 prints the directive declaration in SDL for it
+> too, but `use AbsintheConstraints` is preferred.
 
 #### 2. Add the document phase to your absinthe Pipeline
 
