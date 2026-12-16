@@ -44,14 +44,11 @@ defmodule AbsintheConstraints.Integration.SDLTest do
       end
     end
 
-    test "does NOT emit the @constraints directive declaration in SDL output" do
-      # This is the upstream Absinthe behavior: the SDL renderer only walks the
-      # main schema's directive_definitions and does not include prototype
-      # directives. `use AbsintheConstraints` (which uses `import_directives`)
-      # is the supported path for producing valid SDL.
+    test "emits the @constraints directive declaration in SDL output" do
+      # Absinthe 1.14 prints a prototype schema's custom directives in SDL.
       sdl = Absinthe.Schema.to_sdl(PrototypeSchema)
 
-      refute sdl =~ ~r/directive @constraints\(/
+      assert sdl =~ ~r/directive @constraints\(/
     end
   end
 end

@@ -7,8 +7,8 @@ defmodule AbsintheConstraints.MixProject do
       description:
         "Defines a GraphQL directive to be used with Absinthe to validate input values.",
       package: package(),
-      version: "0.3.0",
-      elixir: "~> 1.11",
+      version: "0.4.0",
+      elixir: "~> 1.17",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       docs: docs()
@@ -23,7 +23,7 @@ defmodule AbsintheConstraints.MixProject do
 
   defp deps do
     [
-      {:absinthe, ">= 1.7.6"},
+      {:absinthe, ">= 1.14.2"},
       {:elixir_uuid, ">= 1.2.1"},
       {:ex_doc, "~> 0.14", only: :dev, runtime: false},
       {:dialyxir, "~> 1.3", only: [:dev], runtime: false}
