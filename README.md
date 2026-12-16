@@ -9,7 +9,7 @@ Install from [Hex.pm](https://hex.pm/packages/absinthe_constraints)
 ```elixir
 def deps do
   [
-    {:absinthe_constraints, "~> 0.3.0"}
+    {:absinthe_constraints, "~> 0.4.0"}
   ]
 end
 ```
